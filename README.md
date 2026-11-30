@@ -2,6 +2,8 @@
 
 화학물질 경고표지(시약병 라벨, SDS 2항)에 들어가는 **GHS 그림문자 9종**을 퀴즈로 익히는 학습용 웹앱입니다.
 
+**▶ 바로 실행: https://soin7563-ops.github.io/ghs-pictogram-quiz/**
+
 | 처음 화면 | 분류 문제와 해설 |
 |---|---|
 | ![처음 화면: 그림문자 9종과 퀴즈 모드](docs/home.png) | ![분류 문제: 분류를 보고 그림문자를 고른 뒤 해설이 나온 화면](docs/quiz.png) |
@@ -27,7 +29,7 @@
 
 ## 실행 방법
 
-설치할 것이 없습니다. HTML, CSS, JavaScript 파일만으로 동작합니다.
+설치할 것이 없습니다. HTML, CSS, JavaScript 파일만으로 동작합니다. 위의 GitHub Pages 주소로 바로 열 수 있습니다. 내 컴퓨터에서 실행하려면 아래처럼 받습니다.
 
 ```bash
 git clone https://github.com/soin7563-ops/ghs-pictogram-quiz.git
